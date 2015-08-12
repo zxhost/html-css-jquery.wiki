@@ -51,7 +51,81 @@ a.join('_')---------字符串化
 
 a.lenght：字符串长度。
 
+<script type='text/javascript'>
+字典：
+  var dian = {'k2':21,'k4':54}
+  var liss = [23,45,32,34,76]
+遍历
+  for (var item in liss){
+    console.log(liss[item]);
+}
 
+for (var i=0;i<liss.length;i++){
+  console.log(liss[i]);
+}
+
+for(var item in dian){
+  console.log(dian[item]);
+}
+
+jquery方式：
+  $.each(dian,function(k,v){
+    
+})
+</script>
+
+DOM编程：
+<h1 onclick='foo();'>请点击</h1> -----------点击的时候会执行对应的函数
+  <script type='text/javascript'>
+    function foo(){
+      var result = confirm('welcome to now')
+      if(result){
+        console.log("zouba!!!!");
+        window.location.href = 'http://www.baidu.com'
+      }else{
+          console.log("xiexieni!!");
+  }
+    console.log（result）;  --------true/false;
+}
+  </script>
+
+定时器：
+<h1 onclick='start();'>start</h1>
+<h1 onclick='stop();'>stop</h1>
+  <script type='text/javascript'>
+    function executes(){
+      console.log('google')
+    }
+  var occ = null
+  function start(){
+  occ = setInterval('executes()',2000);
+  //occ = setTimeout('executes()',2000);
+}
+
+  function stop(){
+  clearInterval(occ);
+  //clearTimeout(occ);
+  }
+  </script>
+
+跑马灯：
+<title>你好，你访问的地址超时了！！&nbsp;&nbsp;</title>
+<script type="text/javascript">
+  fucntion go(){
+    var content = document.title;
+    var firstChar = content.charAt(O)
+    var sub = content.substring(1,content,lenght)
+    document.title = sub + firstChar;
+}
+
+setInterval('go()',1000);
+
+
+-------------------+++-------------------==========--------------
+DOM编程：
+  cc = document.getElementById('2')
+  cc.className='c32'  ----将id是2 的class更改为c32.
+  $('#2').attr('class','c32')
 
 
 
