@@ -20,4 +20,46 @@ $("#d2").text('welcome now'); --------修改text
   $("input[cc='2']").val('xingdong')
   $("input[cc='2']").val()
 
+筛选：
+  $('id2').children().val('child')
+<div id='id2'>
+  <input id='song' type='text' sun='3' />
+</div>
+
+$('#song').parent().addClass('c2');  ----添加一种样式。
+注意：parent表示所有的祖先。
+
+属性：
+  <div auto='nuo' class='y'>  
+    <span id='song'></span>
+  </div>
+ $('#song').parent().attr('auto','xiao')
+  ---改变div的属性为xiao
+
+回到顶点
+  $('body').scrollTop()  ---位置点
+  $('body').scroolTop(0)
+
+绑定事件
+<div class='gotop hide'>返回顶部</div>
+  $(function(){
+     $('.gotop').click(function(){   -----class 为gotop的绑定单击事件
+          $('body').scrollTop(0)
+  });
+      $(window).scroll(function(){
+          var top = $('body').scrollTop();
+          if (top>10){
+               $('.gotop').removeClass('hide');
+          }else{
+               $('.gotop').addClass('hide');
+}
+})
+})  
+
+事件函数：
+    搜索：<input id='search' type='text' value='please input ....'>
+
+
   
+
+
